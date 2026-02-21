@@ -1,0 +1,9 @@
+﻿<svg width="420" height="96" viewBox="0 0 420 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0,4)">
+    <circle cx="34" cy="10" r="2.6" fill="#FF2E2E" opacity="0.65"/>
+    <circle cx="42" cy="6" r="2" fill="#FF2E2E" opacity="0.45"/>
+    <path d="M24 8H48V16L43 23V59C43 66.2 37.2 72 30 72C22.8 72 17 66.2 17 59V23L12 16V8H36" stroke="#FF2E2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 30H41" stroke="#FF2E2E" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+  </g>
+  <text x="76" y="58" fill="#F2F2F2" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="3">LABLOSS</text>
+</svg>
